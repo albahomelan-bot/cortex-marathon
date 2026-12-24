@@ -1,10 +1,10 @@
 {
-    "dayNumber":  108,
-    "dateLabel":  "23 грудня",
-    "yesterdayDate":  "22 гру",
+    "dayNumber":  109,
+    "dateLabel":  "24 грудня",
+    "yesterdayDate":  "23 гру",
     "yesterdayProfit":  "+$1",
-    "todayProfit":  "+$0",
-    "monthProfit":  "+$5",
-    "totalProfit":  "+$934",
+    "todayProfit":  "+$1",
+    "monthProfit":  "+$6",
+    "totalProfit":  "+$935",
     "status":  "LIVE"
 }
